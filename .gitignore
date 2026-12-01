@@ -4,5 +4,3 @@ data
 .env
 *.log
 .claude/settings.local.json
-# original tutor PDFs stay local (repo is public)
-content/_sources/
